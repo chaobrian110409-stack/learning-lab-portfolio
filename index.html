@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090B" />
+  <meta name="description" content="數理推導、模擬實驗、機器人控制與多 AI 工程協作的互動式學習歷程。" />
+  <title>Learning Lab — 學習歷程檔案</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Learning Lab 首頁"><span class="brand-mark"><i></i><i></i><i></i></span><span>LEARNING<span class="brand-muted">.LAB</span></span></a>
+    <div class="top-meta"><span class="status-dot"></span><span>FIELD NOTES / 2026</span><span class="meta-separator">·</span><span>TAICHUNG, TW</span></div>
+    <button class="sound-toggle" id="motionToggle" aria-label="切換動態效果"><span class="motion-icon">◌</span><span>SPATIAL MODE</span><span class="toggle-track"><i></i></span></button>
+  </header>
+  <div class="shell" id="top">
+    <aside class="side-rail">
+      <div class="rail-label">EXPERIMENT INDEX <span>04</span></div>
+      <nav id="stationNav" class="station-nav" aria-label="實驗站導覽"></nav>
+      <div class="rail-bottom"><span class="rail-line"></span><span>SCROLL TO EXPLORE</span><span class="scroll-mark">↓</span></div>
+    </aside>
+    <main class="main-content">
+      <section class="intro" id="intro">
+        <div class="intro-copy">
+          <div class="eyebrow"><span class="eyebrow-rule"></span>ENGINEERING / LEARNING JOURNEY</div>
+          <h1>從好奇開始，<br><span>把想法變成可驗證的系統。</span></h1>
+          <p class="intro-text">數理推導、模擬實驗、機器人控制與多 AI 協作——一段從直覺出發，持續用數據校正的實作歷程。</p>
+        </div>
+        <div class="intro-index"><span class="index-small">SELECTED WORK</span><strong>04</strong><span class="index-caption">EXPERIMENT<br>STATIONS</span><span class="index-orbit"></span></div>
+      </section>
+      <div class="section-head" id="stationHead"></div>
+      <div id="stationRoot" class="station-root"></div>
+      <footer class="site-footer"><div class="footer-logo"><span class="brand-mark"><i></i><i></i><i></i></span> LEARNING.LAB</div><span>BUILD · MEASURE · REFINE</span><span class="footer-year">2026 / TAICHUNG</span></footer>
+    </main>
+  </div>
+  <div class="transition-layer" id="transitionLayer" aria-hidden="true"><div class="transition-grid"></div><div class="transition-ring ring-one"></div><div class="transition-ring ring-two"></div><div class="transition-readout"><span>SPATIAL TRANSIT</span><strong>00<span id="transitNum">01</span></strong><i></i><small id="transitLabel">ENTERING NEXT STATION</small></div></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
